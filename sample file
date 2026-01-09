@@ -8,11 +8,11 @@ public class SumCalculator {
 
         try {
             // Prompt user for first number
-            System.out.print("Enter the first integer: ");
+            System.out.print("Enter the zero integer: ");
             int num1 = scanner.nextInt();
 
             // Prompt user for second number
-            System.out.print("Enter the second integer: ");
+            System.out.print("Enter the first integer: ");
             int num2 = scanner.nextInt();
 
             // Calculate sum
